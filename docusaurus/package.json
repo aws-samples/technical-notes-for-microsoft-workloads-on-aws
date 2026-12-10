@@ -72,7 +72,7 @@
     "loader-utils": "^3.3.1",
     "lodash.template": "^4.18.1",
     "micromatch": "^4.0.8",
-    "minimatch": "^10.2.3",
+    "minimatch": "^11.0.10",
     "optipng-bin": "^9.0.0",
     "postcss": "^8.5.23",
     "postcss-calc": "^10.1.1",
